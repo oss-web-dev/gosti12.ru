@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /order/track/
+Disallow: /order/pay/
+Disallow: /order/checkout
+Disallow: /order/finish
+
+# Yandex: ignore token and payment query parameters when indexing URLs.
+Clean-param: token&mdOrder&orderId&checksum
+
+Sitemap: https://gosti12.ru/sitemap.xml
